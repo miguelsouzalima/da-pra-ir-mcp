@@ -22,3 +22,13 @@ claude_desktop_config.json*
 .vscode/
 .DS_Store
 Thumbs.db
+
+# Backups, credenciais alternativas e arquivos de distribuição locais
+*.p12
+*.pfx
+*.secrets
+secrets/
+*.old
+*.backup
+*.tmp
+*.zip
