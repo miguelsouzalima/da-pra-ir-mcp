@@ -1,0 +1,67 @@
+V1.0.0 — execução local, Linux/Python 3.13
+Python 3.13.5
+Compilação: OK
+Todos os cinco testes passaram!
+==================================================
+Todos os quatorze testes passaram!
+==================================================
+==================================================
+Todos os seis grupos de testes passaram!
+==================================================
+MCP e Google simulados; rede bloqueada no harness:
+Ran 8 tests in 0.002s
+OK
+14 registros MCP (decorador simulado)
+Teste 01 - Lembretes validos: APROVADO
+Teste 02 - Normalizacao: APROVADO
+Teste 03 - Sem lembretes: APROVADO
+Teste 04 - Entradas invalidas: APROVADO
+Teste 05 - Estrutura da API: APROVADO
+Teste 06 - Integridade da proposta: APROVADO
+Teste 07 - Validacao temporal: APROVADO
+Todos os sete grupos de testes passaram!
+Teste 01 - Identificador invalido: APROVADO
+Teste 02 - Proposta inexistente: APROVADO
+Teste 03 - Proposta adulterada: APROVADO
+Teste 04 - Autorizacao expirada: APROVADO
+Teste 05 - Conflito posterior: APROVADO
+Teste 01 - Reutilizacao: APROVADO
+Teste 02 - HTTP 409: APROVADO
+Total de sucessos: 1
+Total de bloqueios: 1
+Chamadas de insercao: 1
+Chamadas de execucao: 1
+Autorizacao existente: False
+Bloqueio existente: False
+Teste 03 - Concorrencia: APROVADO
+test_erro (__main__.Cartao.test_erro) ... ok
+test_png (__main__.Cartao.test_png) ... ok
+test_resposta (__main__.Cartao.test_resposta) ... ok
+test_resposta_invalida (__main__.Cartao.test_resposta_invalida) ... ok
+test_sem_agenda (__main__.Cartao.test_sem_agenda) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.880s
+
+OK
+
+
+V1.0.1 — Linux/Python 3.13.5, Pillow 12.3.0
+Regras (5), alternativas (14), planejamento (6): códigos de saída 0.
+Harness offline (23 grupos/cenários, mocks MCP e Google): código de saída 0.
+Renderizador: 7 testes, OK, incluindo série temporal e ausência de dados.
+Total: 55 cenários/grupos offline; sem execução real de APIs nesta atualização.
+
+V1.0.2 — regressão da distribuição, Linux/Python 3.13.5
+Regras (5), alternativas (14), planejamento (6): código de saída 0.
+Harness offline (23 grupos/cenários, mocks MCP/Google, rede bloqueada): código de saída 0.
+Renderização: 7 testes, OK. Total 55 cenários/grupos (mesma composição da V1.0.1).
+Não foram consultadas APIs reais nem utilizados segredos nesta montagem.
+
+Evidências do autor no Windows/Claude (26–27/11/2026):
+- V1.0.0: quatro APIs HTTP 200; Calendar OAuth autenticado, 5 eventos retornados, sem escrita.
+- V1.0.1: 7 testes visuais OK em 2,000 s, list_tools real: 14 ferramentas; miniatura PNG e arquivo local retornados pelo MCP.
+- Experiência V1.0.2: painel inline de confirmação e dashboard completo; proposta/resultado de agendamento visual automático.
+- AUTORIZAR pessoalmente no terminal, 10 min. Consulta independente: 1 evento correspondente, 28/11/2026 17:09–19:25 UTC-03:00, confirmed. Autor confirmou visualização posterior.
+- Link inicial não abriu, causa não determinada; lembrete de 30 min não reconsultado.
+- A montagem final não foi instalada novamente no Windows.

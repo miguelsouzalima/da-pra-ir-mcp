@@ -1,0 +1,24 @@
+# Credenciais e backups (nunca versionar)
+.env
+.env.*
+!.env.example
+credentials*.json*
+token*.json*
+client_secret*.json*
+*.pem
+*.key
+*.bak
+# Ambientes, caches e saídas privadas
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.agendamentos/
+.cartoes/
+*.lock
+*.log
+claude_desktop_config.json*
+.vscode/
+.DS_Store
+Thumbs.db

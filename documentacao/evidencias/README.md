@@ -1,0 +1,3 @@
+# Evidências do teste de aceitação (27/11/2026)
+
+01–03: capturas do dashboard nativo do Claude, baseadas nos dados consultados para 28/11/2026, com classificação desfavorável no plano das 08h. Não são previsão atual. 04: recorte do painel de sucesso do agendamento de um plano distinto, às 18h, sem o comando/identificador da proposta. 05: recorte da consulta direta à agenda principal, que encontrou um evento correspondente com status confirmed. O autor depois confirmou que o encontrou na interface. Lembrete de 30 minutos apresentado na proposta, não reconsultado. Imagens de eventos e caminhos privados foram omitidas. Capturas não são logs brutos completos; o texto e métricas do dashboard não foram comparados campo a campo com cada retorno bruto.
